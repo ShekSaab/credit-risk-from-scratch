@@ -50,5 +50,5 @@ python -m pytest
 - Duffie, D. and Singleton, K. (1999). Modeling Term Structures of Defaultable Bonds. *Review of Financial Studies* 12(4), 687-720.
 - Li, D. (2000). On Default Correlation: A Copula Function Approach. *Journal of Fixed Income* 9(4), 43-54.
 - Gordy, M. (2003). A Risk-Factor Model Foundation for Ratings-Based Bank Capital Rules. *Journal of Financial Intermediation* 12(3), 199-232.
-- - Vasicek, O. A. (2002). The Distribution of Loan Portfolio Value. *Risk* 15(12).
+- Vasicek, O. A. (2002). The Distribution of Loan Portfolio Value. *Risk* 15(12).
 - Lando, D. (2004). *Credit Risk Modeling: Theory and Applications*. Princeton University Press.
